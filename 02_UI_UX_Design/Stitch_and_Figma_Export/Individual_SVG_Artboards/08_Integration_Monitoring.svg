@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+<rect x="0" y="0" width="1440" height="900" rx="0" fill="#F8FAFC"/>
+<rect x="0" y="0" width="256" height="900" rx="0" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="20" y="16" width="32" height="32" rx="8" fill="#4F46E5"/>
+<text x="36" y="37" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">CE</text>
+<text x="62" y="30" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#0F172A" text-anchor="start">CloudEagle AI</text>
+<text x="62" y="46" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="500" fill="#64748B" text-anchor="start">Integration Builder</text>
+<line x1="0" y1="64" x2="1440" y2="64" stroke="#E2E8F0" stroke-width="1"/>
+<text x="22" y="92" font-family="Inter, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#64748B" text-anchor="start">WORKSPACE</text>
+<rect x="12" y="104" width="232" height="38" rx="8" fill="#EEF2FF"/>
+<text x="26" y="128" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#4F46E5" text-anchor="start">Integration Dashboard</text>
+<rect x="12" y="148" width="232" height="38" rx="8" fill="#FFFFFF"/>
+<text x="26" y="172" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#475569" text-anchor="start">+ Create Integration</text>
+<text x="22" y="224" font-family="Inter, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#64748B" text-anchor="start">GUARDRAILS &amp; TRUST</text>
+<rect x="16" y="238" width="224" height="124" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<text x="30" y="262" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0F172A" text-anchor="start">3-Stage Safety Gate</text>
+<text x="30" y="284" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">AST validated, tested in</text>
+<text x="30" y="300" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">isolated sandbox, and</text>
+<text x="30" y="316" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">explicitly human-approved.</text>
+<text x="30" y="344" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#4F46E5" text-anchor="start">No-code business workflow</text>
+<rect x="256" y="0" width="1184" height="64" rx="0" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="284" y="14" width="380" height="36" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<text x="300" y="37" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="400" fill="#64748B" text-anchor="start">Search integrations (e.g. Calendly, Slack, Zoom)...</text>
+<rect x="1090" y="14" width="170" height="36" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<text x="1106" y="30" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0F172A" text-anchor="start">Alex Rivera</text>
+<text x="1106" y="43" font-family="Inter, -apple-system, sans-serif" font-size="10" font-weight="400" fill="#64748B" text-anchor="start">IT Operations Admin</text>
+<rect x="1272" y="14" width="144" height="36" rx="8" fill="#4F46E5"/>
+<text x="1344" y="37" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">+ Create Integration</text>
+<rect x="288" y="86" width="1116" height="54" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="302" y="97" width="172" height="32" rx="8" fill="#ECFDF5"/>
+<text x="388.0" y="117" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#047857" text-anchor="middle">✓ 1. AI Analysis</text>
+<rect x="484" y="97" width="172" height="32" rx="8" fill="#ECFDF5"/>
+<text x="570.0" y="117" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#047857" text-anchor="middle">✓ 2. Modules</text>
+<rect x="666" y="97" width="172" height="32" rx="8" fill="#ECFDF5"/>
+<text x="752.0" y="117" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#047857" text-anchor="middle">✓ 3. Sandbox Test</text>
+<rect x="848" y="97" width="172" height="32" rx="8" fill="#ECFDF5"/>
+<text x="934.0" y="117" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#047857" text-anchor="middle">✓ 4. Security Review</text>
+<rect x="1030" y="97" width="172" height="32" rx="8" fill="#ECFDF5"/>
+<text x="1116.0" y="117" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#047857" text-anchor="middle">✓ 5. Production Deploy</text>
+<rect x="1212" y="97" width="172" height="32" rx="8" fill="#4F46E5"/>
+<text x="1298.0" y="117" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">6. Monitoring</text>
+<text x="288" y="174" font-family="Inter, -apple-system, sans-serif" font-size="22" font-weight="600" fill="#0F172A" text-anchor="start">Integration Monitoring</text>
+<rect x="540" y="154" width="88" height="24" rx="12" fill="#ECFDF5"/>
+<circle cx="552" cy="166" r="3.5" fill="#047857"/>
+<text x="562" y="170" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#047857" text-anchor="start">Healthy</text>
+<rect x="1030" y="158" width="120" height="34" rx="8" fill="#4F46E5"/>
+<text x="1090" y="179" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">Run Sync Now</text>
+<rect x="1160" y="158" width="140" height="34" rx="8" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1"/>
+<text x="1230" y="179" font-family="Inter, -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#B45309" text-anchor="middle">Simulate 429 Burst</text>
+<rect x="1310" y="158" width="94" height="34" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="1357" y="179" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="500" fill="#475569" text-anchor="middle">Disable</text>
+<rect x="288" y="214" width="212" height="82" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="304" y="238" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">Integration Health</text>
+<text x="304" y="274" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#047857" text-anchor="start">Healthy</text>
+<rect x="514" y="214" width="212" height="82" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="530" y="238" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">Last Successful Sync</text>
+<text x="530" y="274" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#0F172A" text-anchor="start">Dec 16, 17:41</text>
+<rect x="740" y="214" width="212" height="82" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="756" y="238" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">API Failures</text>
+<text x="756" y="274" font-family="Inter, -apple-system, sans-serif" font-size="18" font-weight="600" fill="#0F172A" text-anchor="start">0</text>
+<rect x="966" y="214" width="212" height="82" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="982" y="238" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">Auth Errors (401)</text>
+<text x="982" y="274" font-family="Inter, -apple-system, sans-serif" font-size="18" font-weight="600" fill="#0F172A" text-anchor="start">0</text>
+<rect x="1192" y="214" width="212" height="82" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="1208" y="238" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">Rate-Limit Hits (429)</text>
+<text x="1208" y="274" font-family="Inter, -apple-system, sans-serif" font-size="18" font-weight="600" fill="#0F172A" text-anchor="start">0</text>
+<rect x="288" y="316" width="730" height="380" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="312" y="348" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#0F172A" text-anchor="start">Execution History &amp; Error Logs</text>
+<rect x="312" y="374" width="84" height="24" rx="12" fill="#ECFDF5"/>
+<circle cx="324" cy="386" r="3.5" fill="#047857"/>
+<text x="334" y="390" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#047857" text-anchor="start">Passed</text>
+<text x="410" y="390" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600" fill="#0F172A" text-anchor="start">SCHEDULED_SYNC</text>
+<text x="650" y="390" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">production · HTTP 200 · 340ms</text>
+<text x="312" y="418" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">Synchronized organization members, scheduled events, and derived seat metrics.</text>
+<rect x="312" y="462" width="84" height="24" rx="12" fill="#ECFDF5"/>
+<circle cx="324" cy="474" r="3.5" fill="#047857"/>
+<text x="334" y="478" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#047857" text-anchor="start">Passed</text>
+<text x="410" y="478" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600" fill="#0F172A" text-anchor="start">PRODUCTION_DEPLOYMENT_SYNC</text>
+<text x="650" y="478" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">production · HTTP 200 · 420ms</text>
+<text x="312" y="506" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">Deployed v1 to Production-US (sandbox_demo); initial sync completed.</text>
+<rect x="312" y="550" width="84" height="24" rx="12" fill="#ECFDF5"/>
+<circle cx="324" cy="562" r="3.5" fill="#047857"/>
+<text x="334" y="566" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#047857" text-anchor="start">Passed</text>
+<text x="410" y="566" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600" fill="#0F172A" text-anchor="start">SANDBOX_TEST_SUITE</text>
+<text x="650" y="566" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">sandbox · HTTP 200 · 1087ms</text>
+<text x="312" y="594" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">Sandbox test suite completed: 6 passed, 1 warning, 0 failed.</text>
+<rect x="1038" y="316" width="366" height="380" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="1060" y="348" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#0F172A" text-anchor="start">Version History &amp; Rollback</text>
+<text x="1060" y="390" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#0F172A" text-anchor="start">v1</text>
+<rect x="1090" y="374" width="80" height="24" rx="12" fill="#ECFDF5"/>
+<circle cx="1102" cy="386" r="3.5" fill="#047857"/>
+<text x="1112" y="390" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#047857" text-anchor="start">Active</text>
+<text x="1060" y="416" font-family="Inter, -apple-system, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">Deployed to Production-US (sandbox_demo)</text>
+<text x="1060" y="434" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">Alex Rivera · Production-US</text>
+</svg>

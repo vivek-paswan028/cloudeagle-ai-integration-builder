@@ -1,0 +1,46 @@
+# Google Stitch & Figma UI/UX Export Pack — CloudEagle AI Integration Builder
+
+This folder gives you **three immediate ways** to get editable designs into **Figma** or **Google Stitch (`stitch.withgoogle.com`)**:
+
+1. **Direct Editable Figma Import (`.svg` Vector Artboards):**
+   - Drag and drop [`CloudEagle_All_8_Screens_Figma_Editable.svg`](file:///Users/vivekpaswan/cloudeagle-assignment/CloudEagle-AI-Integration-Builder/02_UI_UX_Design/Stitch_and_Figma_Export/CloudEagle_All_8_Screens_Figma_Editable.svg) (or any file in [`Individual_SVG_Artboards/`](file:///Users/vivekpaswan/cloudeagle-assignment/CloudEagle-AI-Integration-Builder/02_UI_UX_Design/Stitch_and_Figma_Export/Individual_SVG_Artboards)) directly onto a Figma canvas.
+   - Figma automatically converts SVG `<rect>`, `<text>`, `<g>`, badges, cards, and tables into **editable Figma frames, shapes, and text layers**.
+2. **Google Stitch (`stitch.withgoogle.com`) → "Copy to Figma":**
+   - Paste any prompt below into **Google Stitch**, generate the screen, and click **Copy to Figma** to paste editable Auto-Layout Figma frames directly into your `.fig` file.
+3. **Design Tokens + Stitched Visual Board:**
+   - Import [`figma-tokens.json`](file:///Users/vivekpaswan/cloudeagle-assignment/CloudEagle-AI-Integration-Builder/02_UI_UX_Design/Stitch_and_Figma_Export/figma-tokens.json) via *Tokens Studio for Figma*.
+   - Drop [`CloudEagle_Stitched_UI_Flow.png`](file:///Users/vivekpaswan/cloudeagle-assignment/CloudEagle-AI-Integration-Builder/02_UI_UX_Design/Stitch_and_Figma_Export/CloudEagle_Stitched_UI_Flow.png) into FigJam or Figma as the annotated 8-screen visual reference.
+
+---
+
+## Global Stitch Design System Prompt (Paste First or Prepend)
+
+> Design a modern B2B enterprise SaaS web application called **"CloudEagle AI Integration Builder"** (Tagline: *"From API Documentation to Working Integrations — Without Writing Code."*). Visual style inspired by Linear, Stripe Dashboard, and Vercel: clean light interface (`#F8FAFC` canvas, `#FFFFFF` cards, `1px solid #E2E8F0` borders), Inter sans-serif typography, `#4F46E5` Indigo primary accent, `#0F172A` Slate-900 headings, `#047857` Emerald success badges, `#B45309` Amber warnings, `#BE123C` Rose errors. Persistent 256px left sidebar (`Integration Dashboard`, `Create Integration`, `3-Stage Safety Gate` trust card) and 64px top bar (search input, notification bell, user profile `Alex Rivera · IT Operations Admin`, primary `+ Create Integration` button). Target non-technical IT & SaaS Ops users—NO IDE or code editor as primary interface. Desktop `1440x900`.
+
+---
+
+## Screen-by-Screen Google Stitch Prompts
+
+### Screen 1 — Integration Dashboard
+> Create Screen 1 ("Integration Dashboard") for CloudEagle AI Integration Builder using the global light SaaS theme. Below the page header ("Integration Dashboard" + subtitle + "Refresh" and "+ Create Integration" buttons), show a 6-card KPI row: Total Integrations (3), Active Integrations (1), Draft / In Progress (1), Failed Integrations (1), Integration Health (100%), Last Sync Time (Dec 16, 11:44 AM). Below KPIs, show a clean table card "Recently Created Integrations" with columns: Integration, Application, Workflow Stage pill, Health pill, Last Synchronization, and Action button ("Continue Setup ->" / "Monitor ->"). Include rows for Notion (Draft), Zoom (Failed / Error), and Slack (Active in Production / Healthy).
+
+### Screen 2 — Create New Integration
+> Create Screen 2 ("Create New Integration") for CloudEagle AI Integration Builder. Centered white form card (`max-width 768px`) with header "Create New Integration" and a secondary "Load Calendly Preset" button. Form fields: 2-column row for "Integration Name" (`Calendly SaaS Ops Integration`) and "Application Name" (`Calendly`); full-width "API Documentation URL" (`https://developer.calendly.com/api-docs/4b402d5ab3edd-calendly-developer`) with green lock helper note "Protected against SSRF & prompt injection"; "Authentication Method" dropdown (`Personal Access Token / OAuth 2.1`); 2x3 clickable checkbox cards under "Data to Retrieve" (`Users`, `Events`, `Activities`, `Usage Metrics`, `Organizations`, `Event Types`); natural-language textarea labeled "What data would you like to retrieve from this application?"; bottom primary Indigo CTA "Analyze Documentation ->".
+
+### Screen 3 — AI Documentation Analysis
+> Create Screen 3 ("AI Documentation Analysis") with a 6-step horizontal progress bar at top (`1. AI Analysis` active in Indigo, `2. Modules`, `3. Sandbox Test`, `4. Security Review`, `5. Production Deploy`, `6. Monitoring`). Show an Emerald banner: "Untrusted Documentation Sanitized · AI Engine: claude-sonnet-5-5". Show a 2-column grid of 8 completed AI analysis stage cards with green checkmarks (URL Validation, Documentation Extraction & Sanitization, Authentication Identification, API Endpoint Discovery, Request/Response Schema Extraction, Pagination Identification, Rate-Limit Identification, Permission & Scope Analysis). Below, show an Amber transparency callout "Usage Metrics Transparency: Derived vs. Unavailable Metrics" explaining Calendly API v2 has no dedicated analytics endpoint, with 2 inner white cards comparing Derivable vs. Not Exposed metrics. Bottom card: "Discovered Verified API Endpoints" table (`/users/me`, `/users/{uuid}`, `/organization_memberships`, `/organizations/{uuid}`, `/scheduled_events`, `/scheduled_events/{event_uuid}/invitees`, `/event_types`, `/activity_log_entries`).
+
+### Screen 4 — Generated Integration Modules
+> Create Screen 4 ("Generated Integration Modules") with top horizontal stepper (`1. AI Analysis` green check, `2. Modules` active Indigo). Header with "Code Validated" badge and primary CTA "Proceed to Sandbox Testing ->". Show validation summary bar: "Static Code Validation Complete: 10/10 modules passed · Python AST + Ruff". Display a 2-column grid of modular cards: API Client (`client.py`), Authentication (`authentication.py`), User Retrieval (`users.py`), Event Retrieval (`events.py`), Usage Data Retrieval (`usage_metrics.py`), Pagination (`pagination.py`), Error Handling (`error_handler.py`), Logging (`logger.py`). Each card shows plain-English description, green `Passed` badge, version tag `v1`, "View Details" button, "Regenerate" button, and subtle link "Inspect Source (Advanced)".
+
+### Screen 5 — Sandbox Testing Dashboard
+> Create Screen 5 ("Sandbox Testing Dashboard") with stepper at `3. Sandbox Test`. Top banner showing "Isolated Execution Environment" with segmented toggle (`Mock Calendly API v2` active vs `Live API Token`). Summary strip of 5 KPI cards: Passed Tests (6), Failed Tests (0), Warnings (1), API Requests Made (7), Execution Duration (1087 ms). Main card "Detailed Sandbox Test Report" with 7 status rows: Authentication Test (Passed), API Connectivity (Passed), User Retrieval (Passed), Event Retrieval (Passed), Pagination Test (Passed), Rate-Limit Handling (Passed), Error Handling & Plan Warnings (Warning: Activity log requires Enterprise plan). Below: 4-metric "Sample Derived Usage Output (Sandbox)" card (3 Total Seats, 2 Active Seats, 1 Inactive Seat, 66.7% Utilization) and dark terminal log viewer "Sanitized Sandbox Execution Logs".
+
+### Screen 6 — Security & Permissions Review
+> Create Screen 6 ("Security & Permissions Review") with stepper at `4. Security Review`. Top 3-column summary row: Authentication Method, Credential Storage Status (Fernet AES-128-CBC + masked logs), Security Validation Results (0 prompt injections, AST/Ruff PASSED). Middle card "Requested API Permissions & Data Access Scope" listing read-only scopes (`users:read`, `organizations:read`, `scheduled_events:read`, `event_types:read`, `activity_log:read`) with plain-English explanations and risk tags. Amber callout for Disclosed Risks. Bottom card "Explicit Customer Security Approval" with Approving Administrator input, two mandatory acknowledgment checkboxes, audit notes, and Indigo button "Approve Security & Continue to Deploy".
+
+### Screen 7 — Production Deployment
+> Create Screen 7 ("Production Deployment") with stepper at `5. Production Deploy`. Top 3-column Final Configuration Review summary card (`Calendly SaaS Ops Integration`, `10 modules ready`, `Approved by Alex Rivera`). Form card with 2-column dropdowns (`Production-US (us-east-1)` and `Every 6 hours`), 2-card credential selector (`Demo Vault Credential (Mock Production)` vs `Live Calendly Production Token`), explicit confirmation checkbox, and Indigo CTA "Confirm & Deploy to Production". When deployed, display Emerald status banner with Version `v1` and button "Open Live Monitoring".
+
+### Screen 8 — Integration Monitoring
+> Create Screen 8 ("Integration Monitoring") with stepper at `6. Monitoring`. Header with `Healthy` badge, `Active v1` tag, and action buttons: "Run Sync Now" (Indigo), "Simulate 429 Burst" (Amber), "Disable" (white). 5-card KPI row: Integration Health, Last Successful Sync, API Failures (0), Auth Errors (0), Rate-Limit Hits (0). Bottom 2:1 split layout: Left 2/3 card "Execution History & Error Logs" showing timestamped `PRODUCTION_DEPLOYMENT_SYNC` and `SCHEDULED_SYNC` entries (`HTTP 200`, `340ms`); Right 1/3 card "Version History & Rollback" showing `v1 Active` and rollback controls.

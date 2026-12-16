@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+<rect x="0" y="0" width="1440" height="900" rx="0" fill="#F8FAFC"/>
+<rect x="0" y="0" width="256" height="900" rx="0" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="20" y="16" width="32" height="32" rx="8" fill="#4F46E5"/>
+<text x="36" y="37" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">CE</text>
+<text x="62" y="30" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#0F172A" text-anchor="start">CloudEagle AI</text>
+<text x="62" y="46" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="500" fill="#64748B" text-anchor="start">Integration Builder</text>
+<line x1="0" y1="64" x2="1440" y2="64" stroke="#E2E8F0" stroke-width="1"/>
+<text x="22" y="92" font-family="Inter, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#64748B" text-anchor="start">WORKSPACE</text>
+<rect x="12" y="104" width="232" height="38" rx="8" fill="#FFFFFF"/>
+<text x="26" y="128" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#475569" text-anchor="start">Integration Dashboard</text>
+<rect x="12" y="148" width="232" height="38" rx="8" fill="#EEF2FF"/>
+<text x="26" y="172" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#4F46E5" text-anchor="start">+ Create Integration</text>
+<text x="22" y="224" font-family="Inter, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#64748B" text-anchor="start">GUARDRAILS &amp; TRUST</text>
+<rect x="16" y="238" width="224" height="124" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<text x="30" y="262" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0F172A" text-anchor="start">3-Stage Safety Gate</text>
+<text x="30" y="284" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">AST validated, tested in</text>
+<text x="30" y="300" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">isolated sandbox, and</text>
+<text x="30" y="316" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">explicitly human-approved.</text>
+<text x="30" y="344" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#4F46E5" text-anchor="start">No-code business workflow</text>
+<rect x="256" y="0" width="1184" height="64" rx="0" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="284" y="14" width="380" height="36" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<text x="300" y="37" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="400" fill="#64748B" text-anchor="start">Search integrations (e.g. Calendly, Slack, Zoom)...</text>
+<rect x="1090" y="14" width="170" height="36" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<text x="1106" y="30" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0F172A" text-anchor="start">Alex Rivera</text>
+<text x="1106" y="43" font-family="Inter, -apple-system, sans-serif" font-size="10" font-weight="400" fill="#64748B" text-anchor="start">IT Operations Admin</text>
+<rect x="1272" y="14" width="144" height="36" rx="8" fill="#4F46E5"/>
+<text x="1344" y="37" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">+ Create Integration</text>
+<text x="390" y="108" font-family="Inter, -apple-system, sans-serif" font-size="24" font-weight="600" fill="#0F172A" text-anchor="start">Create New Integration</text>
+<text x="390" y="132" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#64748B" text-anchor="start">Provide an API documentation link and describe what business data you need — no coding required.</text>
+<rect x="1120" y="96" width="160" height="34" rx="8" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1"/>
+<text x="1200" y="117" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#4F46E5" text-anchor="middle">Load Calendly Preset</text>
+<rect x="390" y="156" width="890" height="680" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="422" y="192" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#475569" text-anchor="start">Integration Name</text>
+<rect x="422" y="202" width="400" height="38" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="436" y="226" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#0F172A" text-anchor="start">Calendly SaaS Ops Integration</text>
+<text x="846" y="192" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#475569" text-anchor="start">Application Name</text>
+<rect x="846" y="202" width="400" height="38" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="860" y="226" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#0F172A" text-anchor="start">Calendly</text>
+<text x="422" y="272" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#475569" text-anchor="start">API Documentation URL</text>
+<rect x="422" y="282" width="824" height="38" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="436" y="306" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#0F172A" text-anchor="start">https://developer.calendly.com/api-docs/4b402d5ab3edd-calendly-developer</text>
+<text x="422" y="336" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#047857" text-anchor="start">Protected against SSRF &amp; prompt injection: external docs are sanitized as untrusted input.</text>
+<text x="422" y="372" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#475569" text-anchor="start">Authentication Method</text>
+<rect x="422" y="382" width="824" height="38" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="436" y="406" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#0F172A" text-anchor="start">Personal Access Token / OAuth 2.1 (Recommended for Calendly)</text>
+<text x="422" y="450" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#475569" text-anchor="start">Data to Retrieve</text>
+<rect x="422" y="462" width="404" height="52" rx="10" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1"/>
+<text x="438" y="484" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0F172A" text-anchor="start">☑ Users</text>
+<text x="456" y="502" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">Member profiles, emails, roles</text>
+<rect x="842" y="462" width="404" height="52" rx="10" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1"/>
+<text x="858" y="484" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0F172A" text-anchor="start">☑ Events</text>
+<text x="876" y="502" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">Scheduled meetings &amp; invitee status</text>
+<rect x="422" y="524" width="404" height="52" rx="10" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1"/>
+<text x="438" y="546" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0F172A" text-anchor="start">☑ Activities</text>
+<text x="456" y="564" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">Audit &amp; activity log entries (Enterprise)</text>
+<rect x="842" y="524" width="404" height="52" rx="10" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1"/>
+<text x="858" y="546" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0F172A" text-anchor="start">☑ Usage Metrics</text>
+<text x="876" y="564" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">Seat utilization &amp; booking volume</text>
+<rect x="422" y="586" width="404" height="52" rx="10" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1"/>
+<text x="438" y="608" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0F172A" text-anchor="start">☑ Organizations</text>
+<text x="456" y="626" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">Organization plan, stage &amp; memberships</text>
+<rect x="842" y="586" width="404" height="52" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="858" y="608" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0F172A" text-anchor="start">☐ Event Types</text>
+<text x="876" y="626" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">Configured booking templates</text>
+<text x="422" y="668" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#475569" text-anchor="start">What data would you like to retrieve from this application?</text>
+<rect x="422" y="678" width="824" height="72" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="436" y="704" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#0F172A" text-anchor="start">Retrieve all users, their email addresses, scheduled events, and activity data.</text>
+<rect x="1030" y="774" width="216" height="42" rx="8" fill="#4F46E5"/>
+<text x="1138" y="800" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">Analyze Documentation -&gt;</text>
+</svg>

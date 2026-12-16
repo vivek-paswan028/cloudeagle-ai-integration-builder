@@ -1,0 +1,9 @@
+.DS_Store
+node_modules/
+.next/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.benchmarks/
+*.db
+.env

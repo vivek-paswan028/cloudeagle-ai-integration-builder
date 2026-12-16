@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+<rect x="0" y="0" width="1440" height="900" rx="0" fill="#F8FAFC"/>
+<rect x="0" y="0" width="256" height="900" rx="0" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="20" y="16" width="32" height="32" rx="8" fill="#4F46E5"/>
+<text x="36" y="37" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">CE</text>
+<text x="62" y="30" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#0F172A" text-anchor="start">CloudEagle AI</text>
+<text x="62" y="46" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="500" fill="#64748B" text-anchor="start">Integration Builder</text>
+<line x1="0" y1="64" x2="1440" y2="64" stroke="#E2E8F0" stroke-width="1"/>
+<text x="22" y="92" font-family="Inter, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#64748B" text-anchor="start">WORKSPACE</text>
+<rect x="12" y="104" width="232" height="38" rx="8" fill="#EEF2FF"/>
+<text x="26" y="128" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#4F46E5" text-anchor="start">Integration Dashboard</text>
+<rect x="12" y="148" width="232" height="38" rx="8" fill="#FFFFFF"/>
+<text x="26" y="172" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#475569" text-anchor="start">+ Create Integration</text>
+<text x="22" y="224" font-family="Inter, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#64748B" text-anchor="start">GUARDRAILS &amp; TRUST</text>
+<rect x="16" y="238" width="224" height="124" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<text x="30" y="262" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0F172A" text-anchor="start">3-Stage Safety Gate</text>
+<text x="30" y="284" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">AST validated, tested in</text>
+<text x="30" y="300" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">isolated sandbox, and</text>
+<text x="30" y="316" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">explicitly human-approved.</text>
+<text x="30" y="344" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#4F46E5" text-anchor="start">No-code business workflow</text>
+<rect x="256" y="0" width="1184" height="64" rx="0" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="284" y="14" width="380" height="36" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<text x="300" y="37" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="400" fill="#64748B" text-anchor="start">Search integrations (e.g. Calendly, Slack, Zoom)...</text>
+<rect x="1090" y="14" width="170" height="36" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<text x="1106" y="30" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0F172A" text-anchor="start">Alex Rivera</text>
+<text x="1106" y="43" font-family="Inter, -apple-system, sans-serif" font-size="10" font-weight="400" fill="#64748B" text-anchor="start">IT Operations Admin</text>
+<rect x="1272" y="14" width="144" height="36" rx="8" fill="#4F46E5"/>
+<text x="1344" y="37" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">+ Create Integration</text>
+<rect x="288" y="86" width="1116" height="54" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="302" y="97" width="172" height="32" rx="8" fill="#ECFDF5"/>
+<text x="388.0" y="117" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#047857" text-anchor="middle">✓ 1. AI Analysis</text>
+<rect x="484" y="97" width="172" height="32" rx="8" fill="#ECFDF5"/>
+<text x="570.0" y="117" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#047857" text-anchor="middle">✓ 2. Modules</text>
+<rect x="666" y="97" width="172" height="32" rx="8" fill="#4F46E5"/>
+<text x="752.0" y="117" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">3. Sandbox Test</text>
+<rect x="848" y="97" width="172" height="32" rx="8" fill="#F1F5F9"/>
+<text x="934.0" y="117" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#64748B" text-anchor="middle">4. Security Review</text>
+<rect x="1030" y="97" width="172" height="32" rx="8" fill="#F1F5F9"/>
+<text x="1116.0" y="117" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#64748B" text-anchor="middle">5. Production Deploy</text>
+<rect x="1212" y="97" width="172" height="32" rx="8" fill="#F1F5F9"/>
+<text x="1298.0" y="117" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#64748B" text-anchor="middle">6. Monitoring</text>
+<text x="288" y="174" font-family="Inter, -apple-system, sans-serif" font-size="22" font-weight="600" fill="#0F172A" text-anchor="start">Sandbox Testing Dashboard</text>
+<rect x="580" y="154" width="88" height="24" rx="12" fill="#ECFDF5"/>
+<circle cx="592" cy="166" r="3.5" fill="#047857"/>
+<text x="602" y="170" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#047857" text-anchor="start">Passed</text>
+<rect x="1030" y="158" width="155" height="34" rx="8" fill="#4F46E5"/>
+<text x="1107" y="179" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">Run Sandbox Tests</text>
+<rect x="1196" y="158" width="208" height="34" rx="8" fill="#047857"/>
+<text x="1300" y="179" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">Review Security &amp; Permissions -&gt;</text>
+<rect x="288" y="212" width="1116" height="62" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="312" y="238" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#0F172A" text-anchor="start">Isolated Execution Environment</text>
+<text x="312" y="258" font-family="Inter, -apple-system, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">Isolated Subprocess Sandbox / Docker Container · Scrubbed env + temp workspace + 15s timeout</text>
+<rect x="1140" y="224" width="246" height="36" rx="8" fill="#F1F5F9"/>
+<rect x="1144" y="228" width="140" height="28" rx="6" fill="#FFFFFF"/>
+<text x="1214" y="246" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#0F172A" text-anchor="middle">Mock Calendly API v2</text>
+<text x="1335" y="246" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="500" fill="#64748B" text-anchor="middle">Live API Token</text>
+<rect x="288" y="290" width="212" height="78" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="304" y="314" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">Passed Tests</text>
+<text x="304" y="348" font-family="Inter, -apple-system, sans-serif" font-size="22" font-weight="600" fill="#047857" text-anchor="start">6</text>
+<rect x="514" y="290" width="212" height="78" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="530" y="314" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">Failed Tests</text>
+<text x="530" y="348" font-family="Inter, -apple-system, sans-serif" font-size="22" font-weight="600" fill="#BE123C" text-anchor="start">0</text>
+<rect x="740" y="290" width="212" height="78" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="756" y="314" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">Warnings</text>
+<text x="756" y="348" font-family="Inter, -apple-system, sans-serif" font-size="22" font-weight="600" fill="#B45309" text-anchor="start">1</text>
+<rect x="966" y="290" width="212" height="78" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="982" y="314" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">API Requests Made</text>
+<text x="982" y="348" font-family="Inter, -apple-system, sans-serif" font-size="22" font-weight="600" fill="#0F172A" text-anchor="start">7</text>
+<rect x="1192" y="290" width="212" height="78" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="1208" y="314" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">Execution Duration</text>
+<text x="1208" y="348" font-family="Inter, -apple-system, sans-serif" font-size="22" font-weight="600" fill="#0F172A" text-anchor="start">1087 ms</text>
+<rect x="288" y="384" width="1116" height="330" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="312" y="412" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#0F172A" text-anchor="start">Detailed Sandbox Test Report  (Mode: Mock Calendly API v2 Isolated)</text>
+<text x="312" y="448" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0F172A" text-anchor="start">Authentication Test</text>
+<text x="550" y="448" font-family="Inter, -apple-system, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">Verified Bearer token header injection and HTTP 401 rejection.</text>
+<rect x="1285" y="432" width="95" height="24" rx="12" fill="#ECFDF5"/>
+<circle cx="1297" cy="444" r="3.5" fill="#047857"/>
+<text x="1307" y="448" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#047857" text-anchor="start">Passed</text>
+<text x="312" y="486" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0F172A" text-anchor="start">API Connectivity</text>
+<text x="550" y="486" font-family="Inter, -apple-system, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">Called GET /users/me in MOCK mode and anchored current_organization URI.</text>
+<rect x="1285" y="470" width="95" height="24" rx="12" fill="#ECFDF5"/>
+<circle cx="1297" cy="482" r="3.5" fill="#047857"/>
+<text x="1307" y="486" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#047857" text-anchor="start">Passed</text>
+<text x="312" y="524" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0F172A" text-anchor="start">User Retrieval</text>
+<text x="550" y="524" font-family="Inter, -apple-system, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">Retrieved 3 organization members with names, emails, and roles.</text>
+<rect x="1285" y="508" width="95" height="24" rx="12" fill="#ECFDF5"/>
+<circle cx="1297" cy="520" r="3.5" fill="#047857"/>
+<text x="1307" y="524" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#047857" text-anchor="start">Passed</text>
+<text x="312" y="562" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0F172A" text-anchor="start">Event Retrieval</text>
+<text x="550" y="562" font-family="Inter, -apple-system, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">Retrieved 2 scheduled events and 2 event types.</text>
+<rect x="1285" y="546" width="95" height="24" rx="12" fill="#ECFDF5"/>
+<circle cx="1297" cy="558" r="3.5" fill="#047857"/>
+<text x="1307" y="562" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#047857" text-anchor="start">Passed</text>
+<text x="312" y="600" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0F172A" text-anchor="start">Pagination Test</text>
+<text x="550" y="600" font-family="Inter, -apple-system, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">Validated cursor-based pagination across multi-page page_token responses.</text>
+<rect x="1285" y="584" width="95" height="24" rx="12" fill="#ECFDF5"/>
+<circle cx="1297" cy="596" r="3.5" fill="#047857"/>
+<text x="1307" y="600" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#047857" text-anchor="start">Passed</text>
+<text x="312" y="638" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0F172A" text-anchor="start">Rate-Limit Handling</text>
+<text x="550" y="638" font-family="Inter, -apple-system, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">Simulated HTTP 429; verified Retry-After precedence and retry recovery.</text>
+<rect x="1285" y="622" width="95" height="24" rx="12" fill="#ECFDF5"/>
+<circle cx="1297" cy="634" r="3.5" fill="#047857"/>
+<text x="1307" y="638" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#047857" text-anchor="start">Passed</text>
+<text x="312" y="676" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0F172A" text-anchor="start">Error Handling &amp; Plan Warnings</text>
+<text x="550" y="676" font-family="Inter, -apple-system, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">Activity log requires Calendly Enterprise plan (403 handled gracefully).</text>
+<rect x="1285" y="660" width="95" height="24" rx="12" fill="#FFFBEB"/>
+<circle cx="1297" cy="672" r="3.5" fill="#B45309"/>
+<text x="1307" y="676" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#B45309" text-anchor="start">Warning</text>
+<rect x="288" y="730" width="1116" height="130" rx="12" fill="#020617"/>
+<text x="310" y="758" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="start">Sanitized Sandbox Execution Logs</text>
+<text x="310" y="784" font-family="JetBrains Mono, monospace" font-size="11" font-weight="400" fill="#A7F3D0" text-anchor="start">tests/test_calendly_integration.py::test_authentication_and_connectivity PASSED [ 20%]</text>
+<text x="310" y="806" font-family="JetBrains Mono, monospace" font-size="11" font-weight="400" fill="#A7F3D0" text-anchor="start">tests/test_calendly_integration.py::test_scheduled_events_with_429_rate_limit_recovery PASSED [ 80%]</text>
+<text x="310" y="828" font-family="JetBrains Mono, monospace" font-size="11" font-weight="400" fill="#94A3B8" text-anchor="start">5 passed in 0.02s  |  0 raw secrets leaked in structured logs</text>
+</svg>
