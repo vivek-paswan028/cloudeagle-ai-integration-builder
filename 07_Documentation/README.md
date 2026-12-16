@@ -2,6 +2,9 @@
 
 > **"From API Documentation to Working Integrations — Without Writing Code."**
 
+- **Live Editable Figma Design:** https://www.figma.com/design/kOkj6OM0RExZH4sHvE7eKK
+- **GitHub Repository (Working Prototype):** https://github.com/vivek-paswan028/cloudeagle-ai-integration-builder
+
 A production-minded MVP of an AI-powered SaaS Integration Builder designed for CloudEagle.ai. Non-technical IT administrators and SaaS Operations teams can enter a SaaS API documentation URL, describe what data they need in plain English, and let a LangGraph AI pipeline analyze the documentation, generate modular Python connectors, run deterministic AST/Ruff checks, test inside an isolated sandbox, and deploy to production behind a mandatory human security-approval gate.
 
 ---
